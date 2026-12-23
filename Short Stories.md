@@ -32,7 +32,7 @@ permalink: /short stories/
 
 <section class="section section-dark">
   <div class="container">
-    <h2>Red Dust, Old Echos</h2>
+    <h2>Red Dust, Old Echoes</h2>
     
 <p>I am a reader of dust. Time dust, to be exact.</p>
 
