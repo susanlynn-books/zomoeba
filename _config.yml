@@ -12,3 +12,18 @@ author:
 markdown: kramdown
 theme: null
 plugins: []
+
+# Serve the redesigned static pages without competing Markdown routes.
+exclude:
+  - "Short Stories.md"
+  - "about.md"
+  - "about.markdown"
+  - "books.md"
+  - "books - Copy.md"
+  - "contact.md"
+  - "index.md"
+  - "index.markdown"
+  - "README.md"
+  - "Gemfile"
+  - "Gemfile.lock"
+  - "_site"
